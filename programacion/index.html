@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>ZapAdictos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <h2>ZapAdictos</h2>
+    </nav>
+
+    <!-- SERVICIOS -->
+    <section id="servicios">
+
+        <h2><h1 class="contorno">CATEGORIAS</h1></h2>
+
+        <div class="cards">
+
+            <div class="card" onclick="mostrarSeccion('diseno')">
+
+    <video class="video-fondo" muted loop 
+           onmouseover="this.play()"
+           onmouseout="this.pause()">
+        <source src="./video/video1.mp4" type="video/mp4">
+    </video>
+
+    <h3>Zapatos Elegantes</h3>
+    <br>
+    <p>Zapatos Para Ocasiones Especiales.</p>
+
+</div>
+
+           <div class="card" onclick="mostrarSeccion('diseno')">
+
+    <video class="video-card" muted loop
+           onmouseover="this.play()"
+           onmouseout="this.pause()">
+        <source src="./video/video2.mp4" type="video/mp4">
+    </video>
+
+    <h3>Zapatos Elegantes</h3>
+    <br>
+    <p>Zapatos Para Ocasiones Especiales.</p>
+
+</div>
+
+           <div class="card" onclick="mostrarSeccion('diseno')">
+
+    <video class="video-card" muted loop
+           onmouseover="this.play()"
+           onmouseout="this.pause()">
+        <source src="./video/video3.mp4" type="video/mp4">
+    </video>
+
+    <h3>Zapatos Elegantes</h3>
+    <br>
+    <p>Zapatos Para Ocasiones Especiales.</p>
+
+</div>
+        </div>
+    </section>
+
+    <!-- SECCIONES OCULTAS -->
+    <section id="diseno" class="detalle oculto">
+        <h2>Diseño Web</h2>
+        <p>Aquí puedes agregar contenido sobre diseño web.</p>
+        <button onclick="volver()">Volver</button>
+    </section>
+
+    <section id="desarrollo" class="detalle oculto">
+        <h2>Desarrollo</h2>
+        <p>Aquí puedes agregar información técnica y proyectos.</p>
+        <button onclick="volver()">Volver</button>
+    </section>
+
+    <section id="marketing" class="detalle oculto">
+        <h2>Marketing</h2>
+        <p>Aquí puedes agregar estrategias y resultados.</p>
+        <button onclick="volver()">Volver</button>
+    </section>
+    <body>
+        <footer>
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h3>zapAdictos</h3>
+            <p>Expertos en cualquier tipo de calzado</p>
+        </div>
+
+        <div class="footer-links">
+            <h4>Enlaces</h4>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-social">
+            <h4>Síguenos</h4>
+            <div class="social-icons">
+                <a href="#">Facebook</a>
+                <a href="#">Instagram</a>
+                <a href="#">WhatsApp</a>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> ZapAdictos. Todos los derechos reservados.</p>
+    </div>
+</footer>
+    </body>
+
+<script src="./js/index.js"></script>
+</body>
+</html>
